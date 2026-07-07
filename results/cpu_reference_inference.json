@@ -1,0 +1,152 @@
+{
+  "harness": "dx-m1-cpu-reference-inference",
+  "onnxruntime_version": "1.23.2",
+  "note": "CPU reference outputs; DX-M1 NPU would run the compiled .dxnn equivalents.",
+  "models": [
+    {
+      "model": "MobileNetV2-1.onnx",
+      "provider": "CPUExecutionProvider",
+      "input_specs": [
+        {
+          "name": "input.1",
+          "shape": [
+            "batch_size",
+            "3",
+            "224",
+            "224"
+          ],
+          "type": "tensor(float)"
+        }
+      ],
+      "output_specs": [
+        {
+          "name": "536",
+          "shape": [
+            "batch_size",
+            "1000"
+          ],
+          "type": "tensor(float)"
+        }
+      ],
+      "runs": 30,
+      "warmup": 5,
+      "latency_ms": {
+        "min": 3.442,
+        "mean": 4.41,
+        "median": 3.959,
+        "p95": 6.549,
+        "max": 10.273,
+        "stdev": 1.454
+      },
+      "throughput_fps_cpu": 226.75,
+      "output_signature": [
+        {
+          "name": "536",
+          "shape": [
+            1,
+            1000
+          ],
+          "mean": 7e-05
+        }
+      ]
+    },
+    {
+      "model": "YOLOV5S-1.onnx",
+      "provider": "CPUExecutionProvider",
+      "input_specs": [
+        {
+          "name": "images",
+          "shape": [
+            "1",
+            "3",
+            "640",
+            "640"
+          ],
+          "type": "tensor(float)"
+        }
+      ],
+      "output_specs": [
+        {
+          "name": "output0",
+          "shape": [
+            "1",
+            "25200",
+            "85"
+          ],
+          "type": "tensor(float)"
+        }
+      ],
+      "runs": 30,
+      "warmup": 5,
+      "latency_ms": {
+        "min": 72.836,
+        "mean": 77.005,
+        "median": 75.161,
+        "p95": 78.918,
+        "max": 119.6,
+        "stdev": 8.21
+      },
+      "throughput_fps_cpu": 12.99,
+      "output_signature": [
+        {
+          "name": "output0",
+          "shape": [
+            1,
+            25200,
+            85
+          ],
+          "mean": 8.668463
+        }
+      ]
+    },
+    {
+      "model": "YOLOV5S_Face-1.onnx",
+      "provider": "CPUExecutionProvider",
+      "input_specs": [
+        {
+          "name": "input.1",
+          "shape": [
+            "batch",
+            "3",
+            "640",
+            "640"
+          ],
+          "type": "tensor(float)"
+        }
+      ],
+      "output_specs": [
+        {
+          "name": "704",
+          "shape": [
+            "1",
+            "25200",
+            "16"
+          ],
+          "type": "tensor(float)"
+        }
+      ],
+      "runs": 30,
+      "warmup": 5,
+      "latency_ms": {
+        "min": 73.933,
+        "mean": 85.348,
+        "median": 77.67,
+        "p95": 135.324,
+        "max": 137.098,
+        "stdev": 18.505
+      },
+      "throughput_fps_cpu": 11.72,
+      "output_signature": [
+        {
+          "name": "704",
+          "shape": [
+            1,
+            25200,
+            16
+          ],
+          "mean": 248.604324
+        }
+      ]
+    }
+  ]
+}

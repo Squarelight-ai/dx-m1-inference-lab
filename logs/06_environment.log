@@ -1,0 +1,12 @@
+=== dxcom ===
+DX-COM (DEEPX Compiler) 2.3.0
+Copyright (C) 2022-2025 DEEPX Inc.
+Target Hardware: M1
+=== python ===
+Python 3.10.12
+=== onnxruntime ===
+1.23.2
+=== os ===
+Ubuntu 22.04.5 LTS
+=== arch ===
+x86_64

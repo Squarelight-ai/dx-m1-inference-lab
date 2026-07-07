@@ -1,0 +1,15 @@
+2026-07-07 02:25:08,281 - INFO - File logging enabled. Log will be saved to: /work/results/dxnn/MobileNetV2-1/compiler.log
+2026-07-07 02:25:08,286 - INFO - 
+2026-07-07 02:25:08,286 - INFO - ================================================================================
+2026-07-07 02:25:08,286 - INFO -   COMPILATION CONFIGURATION
+2026-07-07 02:25:08,286 - INFO - ================================================================================
+2026-07-07 02:25:08,286 - INFO -   Compiler Version : 2.3.0
+2026-07-07 02:25:08,287 - INFO -   ONNX Model       : /work/build/dx-compiler/dx_com/sample_models/onnx/MobileNetV2-1.onnx
+2026-07-07 02:25:08,287 - INFO -   Config File      : /work/build/dx-compiler/dx_com/sample_models/json/MobileNetV2-1.json
+2026-07-07 02:25:08,287 - INFO -   Output Directory : /work/results/dxnn/MobileNetV2-1
+2026-07-07 02:25:08,287 - INFO - ================================================================================
+2026-07-07 02:25:08,287 - INFO - 
+2026-07-07 02:25:09,267 - INFO - Final result: 1 NPU groups, 0 CPU groups
+2026-07-07 02:25:16,747 - INFO - Inserting preprocessing operations to NPU graph: 3 nodes added
+2026-07-07 02:25:16,748 - INFO - Added nodes: Div(x=255) -> Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225])
+2026-07-07 02:25:16,749 - INFO - Skipped nodes (cannot be inserted in NPU graph): resize, centercrop, convertColor, transpose, expandDim

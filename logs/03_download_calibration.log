@@ -1,0 +1,38 @@
+=== STEP 2: download calibration dataset ===
+============================================================
+  ✅ Calibration dataset ready
+------------------------------------------------------------
+  Archive cache            : /work/build/dx-compiler/download/calibration_dataset.tar.gz
+  Extracted to             : /work/build/dx-compiler/dx_com/calibration_dataset
+  Dataset file count       : 100 file(s)
+
+  JSON patch summary:
+    Patched : 3
+    Skipped : 0
+    Warning : 0
+
+  Next step: run ./3-compile_sample_models.sh
+============================================================
+
+=== inventory ===
+/work/build/dx-compiler/dx_com/sample_models/json/MobileNetV2-1.json
+/work/build/dx-compiler/dx_com/sample_models/json/MobileNetV2-1.json.bak
+/work/build/dx-compiler/dx_com/sample_models/json/YOLOV5S-1.json
+/work/build/dx-compiler/dx_com/sample_models/json/YOLOV5S-1.json.bak
+/work/build/dx-compiler/dx_com/sample_models/json/YOLOV5S_Face-1.json
+/work/build/dx-compiler/dx_com/sample_models/json/YOLOV5S_Face-1.json.bak
+/work/build/dx-compiler/dx_com/sample_models/onnx/MobileNetV2-1.onnx
+/work/build/dx-compiler/dx_com/sample_models/onnx/YOLOV5S-1.onnx
+/work/build/dx-compiler/dx_com/sample_models/onnx/YOLOV5S_Face-1.onnx
+--- calibration ---
+0.jpeg
+1.jpeg
+10.jpeg
+11.jpeg
+12.jpeg
+13.jpeg
+14.jpeg
+15.jpeg
+16.jpeg
+17.jpeg
+100

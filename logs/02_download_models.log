@@ -1,0 +1,26 @@
+=== STEP 1: download sample models ===
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0 30 13.3M   30 4112k    0     0  3875k      0  0:00:03  0:00:01  0:00:02 3883k 74 13.3M   74  9.8M    0     0  4901k      0  0:00:02  0:00:02 --:--:-- 4907k100 13.3M  100 13.3M    0     0  5092k      0  0:00:02  0:00:02 --:--:-- 5096k
+  ✅ Download OK
+
+------------------------------------------------------------
+  [6/6] MobileNetV2-1.json
+------------------------------------------------------------
+  Downloading : https://sdk.deepx.ai/modelzoo/json/MobileNetV2-1.json
+  Saving to   : /work/build/dx-compiler/dx_com/sample_models/json/MobileNetV2-1.json
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100  1187  100  1187    0     0   3436      0 --:--:-- --:--:-- --:--:--  3470100  1187  100  1187    0     0   3434      0 --:--:-- --:--:-- --:--:--  3470
+  ✅ Download OK
+
+============================================================
+  ✅ Sample model download complete
+------------------------------------------------------------
+  Total   : 6 file(s)
+  Success : 6
+  Failed  : 0
+
+  Output directory: /work/build/dx-compiler/dx_com/sample_models/
+
+  Next step: run ./2-download_sample_calibration_dataset.sh
+============================================================
+

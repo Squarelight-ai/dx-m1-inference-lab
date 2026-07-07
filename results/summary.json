@@ -1,0 +1,60 @@
+{
+  "experiment": "DX-M1 M.2 Module — compile + reference-inference validation",
+  "date_utc": "2026-07-07",
+  "compiler": {
+    "name": "DX-COM (DEEPX Compiler)",
+    "version": "2.3.0",
+    "target_hardware": "M1",
+    "source": "https://sdk.deepx.ai/release/dxcom/v2.3.0/"
+  },
+  "environment": {
+    "os": "Ubuntu 22.04.5 LTS",
+    "arch": "x86_64 (linux/amd64 container, QEMU-emulated on Apple Silicon host)",
+    "python": "3.10.12",
+    "onnxruntime": "1.23.2",
+    "note": "No DEEPX NPU hardware present. Compilation is software-only; inference reference is ONNX Runtime CPU."
+  },
+  "models": [
+    {
+      "name": "MobileNetV2-1",
+      "task": "image classification",
+      "onnx_size_mb": 13,
+      "dxnn_size_mb": 7,
+      "npu_groups": 1,
+      "cpu_groups": 0,
+      "compile_wall_time_s": 19,
+      "cpu_reference_latency_ms_mean": 4.41,
+      "cpu_reference_fps": 226.75,
+      "notes": "Fully mapped to NPU (0 CPU groups). Preprocessing (Div/Normalize) fused into NPU graph."
+    },
+    {
+      "name": "YOLOV5S-1",
+      "task": "object detection",
+      "onnx_size_mb": 27,
+      "dxnn_size_mb": 15,
+      "npu_groups": 1,
+      "cpu_groups": 1,
+      "compile_wall_time_s": 218,
+      "cpu_reference_latency_ms_mean": 77.01,
+      "cpu_reference_fps": 12.99,
+      "notes": "Backbone/neck on NPU; detection head partitioned to CPU."
+    },
+    {
+      "name": "YOLOV5S_Face-1",
+      "task": "face detection",
+      "onnx_size_mb": 30,
+      "dxnn_size_mb": 16,
+      "npu_groups": 1,
+      "cpu_groups": 1,
+      "compile_wall_time_s": 229,
+      "cpu_reference_latency_ms_mean": 85.35,
+      "cpu_reference_fps": 11.72,
+      "notes": "Same NPU/CPU partition profile as YOLOV5S-1."
+    }
+  ],
+  "calibration": {
+    "dataset": "DX ModelZoo sample calibration set",
+    "image_count": 100,
+    "quantization": "post-training INT8 (per DX-COM calibration)"
+  }
+}

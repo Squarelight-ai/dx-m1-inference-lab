@@ -1,0 +1,33 @@
+onnxruntime version: 1.23.2
+available providers: ['AzureExecutionProvider', 'CPUExecutionProvider']
+=== Benchmarking MobileNetV2-1.onnx ===
+{
+  "min": 3.442,
+  "mean": 4.41,
+  "median": 3.959,
+  "p95": 6.549,
+  "max": 10.273,
+  "stdev": 1.454
+}
+CPU throughput: 226.75 fps
+=== Benchmarking YOLOV5S-1.onnx ===
+{
+  "min": 72.836,
+  "mean": 77.005,
+  "median": 75.161,
+  "p95": 78.918,
+  "max": 119.6,
+  "stdev": 8.21
+}
+CPU throughput: 12.99 fps
+=== Benchmarking YOLOV5S_Face-1.onnx ===
+{
+  "min": 73.933,
+  "mean": 85.348,
+  "median": 77.67,
+  "p95": 135.324,
+  "max": 137.098,
+  "stdev": 18.505
+}
+CPU throughput: 11.72 fps
+Wrote /work/results/cpu_reference_inference.json

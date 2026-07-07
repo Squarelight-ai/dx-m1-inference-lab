@@ -1,0 +1,16 @@
+2026-07-07 02:29:05,581 - INFO - File logging enabled. Log will be saved to: /work/results/dxnn/YOLOV5S_Face-1/compiler.log
+2026-07-07 02:29:05,585 - INFO - 
+2026-07-07 02:29:05,585 - INFO - ================================================================================
+2026-07-07 02:29:05,585 - INFO -   COMPILATION CONFIGURATION
+2026-07-07 02:29:05,586 - INFO - ================================================================================
+2026-07-07 02:29:05,586 - INFO -   Compiler Version : 2.3.0
+2026-07-07 02:29:05,586 - INFO -   ONNX Model       : /work/build/dx-compiler/dx_com/sample_models/onnx/YOLOV5S_Face-1.onnx
+2026-07-07 02:29:05,586 - INFO -   Config File      : /work/build/dx-compiler/dx_com/sample_models/json/YOLOV5S_Face-1.json
+2026-07-07 02:29:05,586 - INFO -   Output Directory : /work/results/dxnn/YOLOV5S_Face-1
+2026-07-07 02:29:05,586 - INFO - ================================================================================
+2026-07-07 02:29:05,586 - INFO - 
+2026-07-07 02:29:06,918 - INFO - Infection complete: Marked 28 MemoryOp(s) from NPU to CPU
+2026-07-07 02:29:07,064 - INFO - Final result: 1 NPU groups, 1 CPU groups
+2026-07-07 02:32:16,494 - INFO - Inserting preprocessing operations to NPU graph: 1 nodes added
+2026-07-07 02:32:16,496 - INFO - Added nodes: Div(x=255.0)
+2026-07-07 02:32:16,496 - INFO - Skipped nodes (cannot be inserted in NPU graph): resize, convertColor, transpose, expandDim

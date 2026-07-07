@@ -1,0 +1,81 @@
+############################################################
+# Compiling MobileNetV2-1  ->  DX-M1 (.dxnn)   [start: 2026-07-07T02:25:05Z]
+############################################################
+[INFO] - Using optimization level 1. Compilation may take longer.
+[INFO] - For faster compilation, consider using --opt_level 0 (may increase NPU latency).
+[INFO] - File logging enabled. Log will be saved to: /work/results/dxnn/MobileNetV2-1/compiler.log
+[INFO] -
+[INFO] - ================================================================================
+[INFO] -   COMPILATION CONFIGURATION
+[INFO] - ================================================================================
+[INFO] -   Compiler Version : 2.3.0
+[INFO] -   ONNX Model       : /work/build/dx-compiler/dx_com/sample_models/onnx/MobileNetV2-1.onnx
+[INFO] -   Config File      : /work/build/dx-compiler/dx_com/sample_models/json/MobileNetV2-1.json
+[INFO] -   Output Directory : /work/results/dxnn/MobileNetV2-1
+[INFO] - ================================================================================
+[INFO] -
+Quantizing NPU Graphs: 100%|██████████| 4/4 [00:06<00:00,  1.38s/step]
+Optimizing NPU models: 100%|██████████| 1/1 [00:00<00:00,  2.77model/s]
+[INFO] - Inserting preprocessing operations to NPU graph: 3 nodes added
+[INFO] - Added nodes: Div(x=255) -> Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225])
+[INFO] - Skipped nodes (cannot be inserted in NPU graph): resize, centercrop, convertColor, transpose, expandDim
+Compiling Model : 100%|█████████▉| 1.0/1.0 [00:15<00:00, 15.56s/model ]
+# MobileNetV2-1 exit=0  wall_time=19s
+############################################################
+# Compiling YOLOV5S-1  ->  DX-M1 (.dxnn)   [start: 2026-07-07T02:25:24Z]
+############################################################
+[INFO] - Using optimization level 1. Compilation may take longer.
+[INFO] - For faster compilation, consider using --opt_level 0 (may increase NPU latency).
+[INFO] - File logging enabled. Log will be saved to: /work/results/dxnn/YOLOV5S-1/compiler.log
+[INFO] -
+[INFO] - ================================================================================
+[INFO] -   COMPILATION CONFIGURATION
+[INFO] - ================================================================================
+[INFO] -   Compiler Version : 2.3.0
+[INFO] -   ONNX Model       : /work/build/dx-compiler/dx_com/sample_models/onnx/YOLOV5S-1.onnx
+[INFO] -   Config File      : /work/build/dx-compiler/dx_com/sample_models/json/YOLOV5S-1.json
+[INFO] -   Output Directory : /work/results/dxnn/YOLOV5S-1
+[INFO] - ================================================================================
+[INFO] -
+[INFO] - Final result: 1 NPU groups, 1 CPU groups
+Calibration: 100%|██████████| 100/100 [03:02<00:00,  1.78s/data]
+Quantizing NPU Graphs: 100%|██████████| 4/4 [03:04<00:00, 40.34s/step]
+Optimizing NPU models: 100%|██████████| 1/1 [00:00<00:00,  2.02model/s]
+[INFO] - Inserting preprocessing operations to NPU graph: 1 nodes added
+[INFO] - Added nodes: Div(x=255)
+[INFO] - Skipped nodes (cannot be inserted in NPU graph): resize, convertColor, transpose, expandDim
+Searching for optimal schedule: 100%|██████████| 3/3 [00:00<00:00, 27.29it/s]
+Searching for optimal schedule: 100%|██████████| 6/6 [00:00<00:00, 55.20it/s]
+Searching for optimal schedule: 100%|██████████| 3/3 [00:00<00:00, 15.50it/s]
+Setting DMA Registers: 100%|██████████| 133/133 [00:03<00:00, 55.64schedule/s]
+Compiling Model : 100%|█████████▉| 1.0/1.0 [03:33<00:00, 214.57s/model ]
+# YOLOV5S-1 exit=0  wall_time=218s
+############################################################
+# Compiling YOLOV5S_Face-1  ->  DX-M1 (.dxnn)   [start: 2026-07-07T02:29:02Z]
+############################################################
+[INFO] - Using optimization level 1. Compilation may take longer.
+[INFO] - For faster compilation, consider using --opt_level 0 (may increase NPU latency).
+[INFO] - File logging enabled. Log will be saved to: /work/results/dxnn/YOLOV5S_Face-1/compiler.log
+[INFO] -
+[INFO] - ================================================================================
+[INFO] -   COMPILATION CONFIGURATION
+[INFO] - ================================================================================
+[INFO] -   Compiler Version : 2.3.0
+[INFO] -   ONNX Model       : /work/build/dx-compiler/dx_com/sample_models/onnx/YOLOV5S_Face-1.onnx
+[INFO] -   Config File      : /work/build/dx-compiler/dx_com/sample_models/json/YOLOV5S_Face-1.json
+[INFO] -   Output Directory : /work/results/dxnn/YOLOV5S_Face-1
+[INFO] - ================================================================================
+[INFO] -
+Calibration: 100%|██████████| 100/100 [03:06<00:00,  1.85s/data]
+Quantizing NPU Graphs: 100%|██████████| 4/4 [03:08<00:00, 41.27s/step]
+Optimizing NPU models: 100%|██████████| 1/1 [00:00<00:00,  1.82model/s]
+[INFO] - Added nodes: Div(x=255.0)
+[INFO] - Skipped nodes (cannot be inserted in NPU graph): resize, convertColor, transpose, expandDim
+Searching for optimal schedule: 100%|██████████| 4/4 [00:00<00:00, 36.71it/s]
+Searching for optimal schedule: 100%|██████████| 4/4 [00:00<00:00, 36.90it/s]
+Searching for optimal schedule: 100%|██████████| 4/4 [00:00<00:00, 36.54it/s]
+Searching for optimal schedule: 100%|██████████| 3/3 [00:00<00:00, 19.07it/s]
+Searching for optimal schedule: 100%|██████████| 153/153 [00:07<00:00, 54.84it/s]
+Compiling Model : 100%|█████████▉| 1.0/1.0 [03:44<00:00, 225.66s/model ]
+# YOLOV5S_Face-1 exit=0  wall_time=229s
+[note] 1258 repeated 'NNPACK unsupported hardware' warnings suppressed (expected under x86 emulation; no effect on output).

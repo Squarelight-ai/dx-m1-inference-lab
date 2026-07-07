@@ -1,0 +1,9 @@
+# Build workspace (cloned SDKs, venvs, downloaded weights/datasets)
+build/
+dx_rt/
+
+# Large compiled binaries are tracked selectively; keep .dxnn but drop scratch
+*.pyc
+__pycache__/
+.DS_Store
+.claude/

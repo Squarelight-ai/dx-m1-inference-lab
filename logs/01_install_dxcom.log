@@ -1,0 +1,40 @@
+=== Installing DX-COM 2.3.0 (official DEEPX compiler wheel) ===
+Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+Downloading markupsafe-3.0.3-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (20 kB)
+Downloading mypy-2.1.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (15.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.0/15.0 MB 8.2 MB/s  0:00:01
+Downloading ast_serialize-0.6.0-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (1.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 6.9 MB/s  0:00:00
+Downloading librt-0.12.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (501 kB)
+Downloading mypy_extensions-1.1.0-py3-none-any.whl (5.0 kB)
+Downloading pathspec-1.1.1-py3-none-any.whl (57 kB)
+Downloading tomli-2.4.1-py3-none-any.whl (14 kB)
+Downloading packaging-26.2-py3-none-any.whl (100 kB)
+Downloading tqdm-4.68.3-py3-none-any.whl (78 kB)
+Installing collected packages: sortedcontainers, nvidia-cusparselt-cu13, mpmath, flatbuffers, cuda-toolkit, typing_extensions, triton, tqdm, tomli, sympy, Rtree, pycryptodome, pybind11, protobuf, Pillow, pathspec, packaging, ordered_set, nvidia-nvtx, nvidia-nvshmem-cu13, nvidia-nvjitlink, nvidia-nccl-cu13, nvidia-curand, nvidia-cufile, nvidia-cuda-runtime, nvidia-cuda-nvrtc, nvidia-cuda-cupti, numpy, networkx, mypy_extensions, MarkupSafe, librt, humanfriendly, fsspec, filelock, cuda-pathfinder, cloudpickle, ast-serialize, scipy, opencv-python, nvidia-cusparse, nvidia-cufft, nvidia-cublas, mypy, ml_dtypes, jinja2, cuda-bindings, coloredlogs, onnxruntime, onnx, nvidia-cusolver, nvidia-cudnn-cu13, torch, dx-com
+
+Successfully installed MarkupSafe-3.0.3 Pillow-12.3.0 Rtree-1.3.0 ast-serialize-0.6.0 cloudpickle-3.1.2 coloredlogs-15.0.1 cuda-bindings-13.3.1 cuda-pathfinder-1.5.6 cuda-toolkit-13.0.2 dx-com-2.3.0 filelock-3.29.6 flatbuffers-25.12.19 fsspec-2026.6.0 humanfriendly-10.0 jinja2-3.1.6 librt-0.12.0 ml_dtypes-0.5.4 mpmath-1.3.0 mypy-2.1.0 mypy_extensions-1.1.0 networkx-3.4.2 numpy-2.2.6 nvidia-cublas-13.1.1.3 nvidia-cuda-cupti-13.0.85 nvidia-cuda-nvrtc-13.0.88 nvidia-cuda-runtime-13.0.96 nvidia-cudnn-cu13-9.20.0.48 nvidia-cufft-12.0.0.61 nvidia-cufile-1.15.1.6 nvidia-curand-10.4.0.35 nvidia-cusolver-12.0.4.66 nvidia-cusparse-12.6.3.3 nvidia-cusparselt-cu13-0.8.1 nvidia-nccl-cu13-2.29.7 nvidia-nvjitlink-13.0.88 nvidia-nvshmem-cu13-3.4.5 nvidia-nvtx-13.0.85 onnx-1.22.0 onnxruntime-1.23.2 opencv-python-5.0.0.93 ordered_set-4.1.0 packaging-26.2 pathspec-1.1.1 protobuf-7.35.1 pybind11-2.13.6 pycryptodome-3.20.0 scipy-1.15.3 sortedcontainers-2.4.0 sympy-1.14.0 tomli-2.4.1 torch-2.12.1 tqdm-4.68.3 triton-3.7.1 typing_extensions-4.16.0
+=== dxcom version ===
+DX-COM (DEEPX Compiler) 2.3.0
+Copyright (C) 2022-2025 DEEPX Inc.
+Target Hardware: M1
+usage: dxcom [-h] [-m MODEL_PATH] [-c CONFIG_PATH] [-o OUTPUT_DIR] [-v]
+             [--gen_log] [--aggressive_partitioning]
+             [--compile_input_nodes COMPILE_INPUT_NODES]
+             [--compile_output_nodes COMPILE_OUTPUT_NODES] [--opt_level {0,1}]
+             [--float64_calibration]
+
+DeepX Compiler CLI.
+
+options:
+  -h, --help            show this help message and exit
+  -m MODEL_PATH, --model_path MODEL_PATH
+                        Path to the ONNX Model file (*.onnx). [Required for
+                        compilation]
+  -c CONFIG_PATH, --config_path CONFIG_PATH
+                        Path to the Model Configuration JSON file (*.json).
+                        [Required for compilation]
+  -o OUTPUT_DIR, --output_dir OUTPUT_DIR
+                        Directory to save the compiled model data. [Required
+                        for compilation]
+  -v, --version         Print compiler module version and exit.
